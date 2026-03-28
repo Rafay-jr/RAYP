@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Portfolio of Rafay Sheikh - Full Stack Developer & AI-Powered Web Creator specializing in HTML, CSS, JS, Node.js, PHP, and AI-based development.">
+    <title>Rafay Sheikh | Full Stack Developer & AI Creator</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Link to CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Live Background -->
+    <canvas id="canvas-bg"></canvas>
+
+    <!-- Navigation -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">RS.</a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="hamburger" id="hamburger">
+                <div class="line"></div>
+                <div class="line"></div>
+                <div class="line"></div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero section">
+        <div class="hero-content reveal">
+            <h2 class="greeting">Hi, I'm</h2>
+            <h1 class="name">Rafay <span class="gradient-text">Sheikh</span></h1>
+            <h3 class="title">Full Stack Developer & AI-Powered Web Creator</h3>
+            <p class="intro-text">
+                Crafting exceptional digital experiences using modern web technologies.
+                Expertise in <strong>HTML, CSS, JavaScript, Node.js, PHP, MySQL, SEO, XML</strong>,
+                and building <strong>AI-based</strong> web solutions.
+            </p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn primary-btn">View My Work</a>
+                <a href="#contact" class="btn secondary-btn">Contact Me</a>
+            </div>
+        </div>
+        <div class="hero-background">
+            <div class="circle circle-1"></div>
+            <div class="circle circle-2"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+        <div class="container reveal">
+            <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>I am a passionate and results-driven Full Stack Developer with a keen eye for modern design and
+                        an obsession with crafting pixel-perfect, high-performance web applications.</p>
+                    <p>By blending traditional technologies like PHP and MySQL with modern stacks such as Node.js and
+                        advanced AI integrations, I create seamless, secure, and scalable digital solutions tailored to
+                        solve complex problems.</p>
+                    <p>When I'm not coding, I am exploring the latest trends in Artificial Intelligence and web
+                        optimization to ensure my projects are always ahead of the curve.</p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-box">
+                        <h4 class="stat-number" style="font-size: 2rem;">Student</h4>
+                        <p class="stat-label">Professional Experience</p>
+                    </div>
+                    <div class="stat-box">
+                        <h4 class="stat-number">100%</h4>
+                        <p class="stat-label">Dedication</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills section">
+        <div class="container reveal">
+            <h2 class="section-title">My <span class="gradient-text">Expertise</span></h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Frontend</h3>
+                    <div class="skill-tags">
+                        <div class="skill-tag">HTML5 / CSS3</div>
+                        <div class="skill-tag">JavaScript (ES6+)</div>
+                        <div class="skill-tag">Responsive UI (Grid/Flexbox)</div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Backend & Database</h3>
+                    <div class="skill-tags">
+                        <div class="skill-tag">Node.js</div>
+                        <div class="skill-tag">PHP</div>
+                        <div class="skill-tag">MySQL & XML</div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Specialized</h3>
+                    <div class="skill-tags">
+                        <div class="skill-tag">AI Integration</div>
+                        <div class="skill-tag">Technical SEO</div>
+                        <div class="skill-tag">Web Performance</div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects section">
+        <div class="container reveal">
+            <h2 class="section-title">Featured <span class="gradient-text">Work</span></h2>
+            <div class="projects-grid">
+
+                <!-- Project 1 -->
+                <div class="project-card">
+                    <div class="project-image" style="background: linear-gradient(135deg, #1db954, #191414);">
+                        <!-- Placeholder for visual -->
+                        <span class="img-placeholder text-gradient"
+                            style="background: linear-gradient(135deg, #ffffff, #b3b3b3); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">SOUND
+                            Group</span>
+                    </div>
+                    <div class="project-info">
+                        <h3>SOUND Group Entertainment</h3>
+                        <p>An ultimate destination for premium music and video entertainment featuring global hits and
+                            local treasures with curated library browsing.</p>
+                        <div class="project-tags">
+                            <span>PHP</span>
+                            <span>MySQL</span>
+                            <span>Media Streaming</span>
+                        </div>
+                        <a href="http://localhost/rseproject/index.php" target="_blank" class="project-link">View
+                            Project &rarr;</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+        <div class="container reveal">
+            <h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2>
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <h3>Let's build something amazing together.</h3>
+                    <p>Whether you have a project in mind, need optimization strategies, or just want to chat about AI
+                        in web development, feel free to reach out.</p>
+                    <div class="contact-details" style="margin-bottom: 2rem;">
+                        <p style="margin-bottom: 0.5rem; font-size: 1.1rem;"><strong
+                                style="color: var(--accent-color);">Phone:</strong> +923401807165</p>
+                        <p style="margin-bottom: 0; font-size: 1.1rem;"><strong
+                                style="color: var(--accent-color);">Email:</strong> rafaysheikh028@gmail.com</p>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" class="social-icon">GH</a>
+                        <a href="https://www.linkedin.com/in/rafay-sheikh" target="_blank" class="social-icon">in</a>
+                        <a href="#" class="social-icon">TW</a>
+                        <a href="#" class="social-icon">DB</a>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" required placeholder="Your Name">
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" required placeholder="Your Email">
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" rows="5" required placeholder="Your Message"></textarea>
+                    </div>
+                    <button type="submit" class="btn primary-btn submit-btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; <span id="year"></span> Rafay Sheikh. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Link to JS -->
+    <script src="script.js"></script>
+</body>
+
+</html>
